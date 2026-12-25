@@ -1,0 +1,7 @@
+data/m05a/
+data/live/
+data/north_sections.json
+data/etag_gantries.json
+__pycache__/
+*.pyc
+.DS_Store
